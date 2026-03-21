@@ -1,5 +1,3 @@
-# ⚙️ Configuração do Ambiente
-
 ## Pré-requisitos
 
 - Docker
