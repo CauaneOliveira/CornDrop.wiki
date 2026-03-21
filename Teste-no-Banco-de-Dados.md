@@ -7,15 +7,28 @@ Você pode usar ferramentas como:
 
 ### Configuração da conexão:
 
-- Host: localhost
-- Porta: 5432
-- Database: corndrop
-- User: user
-- Password: pass
+Caso queira acessar o banco via ferramenta externa (como DBeaver):
+
+* Host: `localhost`
+* Porta: `5432`
+* Database: valor de `POSTGRES_DB`
+* User: valor de `POSTGRES_USER`
+* Password: valor de `POSTGRES_PASSWORD`
 
 ---
 
 ## 🔍 Verificar tabelas
+
+As tabelas são criadas automaticamente no momento da configuração:
+
+* milho
+* rotina
+
+Script localizado em:
+
+```
+db/init.sql
+```
 
 Após conectar:
 
