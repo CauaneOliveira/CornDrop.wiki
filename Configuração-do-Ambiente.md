@@ -2,7 +2,6 @@
 
 - Docker
 - Java 17
-- Maven
 
 ---
 
