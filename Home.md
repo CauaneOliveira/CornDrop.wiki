@@ -1,5 +1,3 @@
-# CornDrop — Sistema Inteligente de Alimentação para Galinhas
-
 ## Sobre o projeto
 
 O CornDrop é um sistema automatizado de alimentação para galinhas, desenvolvido para facilitar a rotina de pequenos produtores rurais. O dispositivo permite programar a liberação de milho de forma automática por meio de uma aplicação, garantindo praticidade, controle e eficiência no manejo alimentar.
