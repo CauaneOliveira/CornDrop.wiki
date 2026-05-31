@@ -1,4 +1,4 @@
-## 🔌 Conectar no banco
+## Conectar no banco
 
 Você pode usar ferramentas como:
 
@@ -17,7 +17,7 @@ Caso queira acessar o banco via ferramenta externa (como DBeaver):
 
 ---
 
-## 🔍 Verificar tabelas
+## Verificar tabelas
 
 As tabelas são criadas automaticamente no momento da configuração:
 
@@ -39,7 +39,7 @@ Após conectar:
 
 ---
 
-## 🧪 Inserir dados de teste
+## Inserir dados de teste
 
 Execute o seguinte SQL:
 
