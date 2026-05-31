@@ -29,14 +29,14 @@ DB_PASSWORD=pass
 ```
 ---
 
-## 🧠 Como funciona
+## Como funciona
 
 * O Docker utiliza essas variáveis para subir o banco de dados
 * O backend utiliza essas mesmas variáveis para se conectar ao banco
 
 ---
 
-## ⚠️ Importante
+## Importante
 
 * O arquivo `.env` não deve ser versionado no Git
 * Utilize o `.env.example` como base
