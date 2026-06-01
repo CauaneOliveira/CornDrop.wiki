@@ -29,8 +29,3 @@ O CornDrop resolve esses problemas automatizando o processo e permitindo control
 * Agricultores com rotina manual
 
 ---
-
-## Documentação
-
-- [Configuração do Ambiente](./Configuração-do-Ambiente)
-- [Teste no Banco de Dados](./Testes-Banco-de-Dados)
